@@ -1,0 +1,9 @@
+name:  Hellow
+on:
+  push
+jobs:
+  say-hello:
+     runs-on: ubuntu-latest
+  steps:
+    - name: Say hellow to every container
+     run: echo"Hellow Dost"
