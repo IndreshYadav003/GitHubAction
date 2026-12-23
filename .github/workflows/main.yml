@@ -1,9 +1,12 @@
-name:  Hellow
+name: Hello
+
 on:
-  push
+  push:
+
 jobs:
   say-hello:
-     runs-on: ubuntu-latest
-  steps:
-    - name: Say hellow to every container
-     run: echo"Hellow Dost"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Say hello to every container
+        run: echo "Hello Dost"
